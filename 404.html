@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex">
+  <title>Page moved</title>
+  <script>
+    const newUrl =
+      "https://lnrsantha.github.io" +
+      window.location.pathname +
+      window.location.search +
+      window.location.hash;
+
+    window.location.replace(newUrl);
+  </script>
+</head>
+<body>
+  <p>This page has moved to
+    <a id="new-link" href="#">lnrsantha.github.io</a>.
+  </p>
+  <script>
+    document.getElementById("new-link").href =
+      "https://lnrsantha.github.io" +
+      window.location.pathname +
+      window.location.search +
+      window.location.hash;
+  </script>
+</body>
+</html>
